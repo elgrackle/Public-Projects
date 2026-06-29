@@ -1,0 +1,1 @@
+I'm trying to develope the best natural human language in english or whatever language in order to get claude to produce the most efficient reponses. Please feel free to take, give, and comment on the Primer. The acronym stands for "Natural Human-AI Command Language-English"
